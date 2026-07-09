@@ -1,0 +1,5 @@
+backtest\engine.py:from core.config import MarketConfig
+patterns\base.py:from core.config import MarketConfig
+patterns\intraday_patterns.py:from core.config import MarketConfig
+signals\scoring.py:from core.config import MarketConfig
+utils\market_hours.py:from core.config import MarketConfig

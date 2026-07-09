@@ -1,0 +1,6 @@
+backtest\engine.py:        position_value = capital * MarketConfig.MAX_POSITION_SIZE
+backtest\engine.py:                          (MarketConfig.SLIPPAGE_BPS + MarketConfig.BROKERAGE_BPS) / 10000
+backtest\engine.py:        slippage_pct = MarketConfig.SLIPPAGE_BPS / 10000
+signals\generator.py:        atr_period = MarketConfig.ATR_LOOKBACK.get(timeframe_str, 14)
+utils\market_hours.py:        self.market_open = MarketConfig.MARKET_OPEN
+utils\market_hours.py:        self.market_close = MarketConfig.MARKET_CLOSE
